@@ -31,7 +31,7 @@ Persons := [
     IsAuthor      := true,
     IsMaintainer  := false,
     Email         := "markus.pfeiffer@morphism.de",
-    WWWHome       := "http://www.morphism.de/~markusp/",
+    WWWHome       := "https://markusp.morphism.de/",
     Place         := "St Andrews",
     Institution   := "University of St Andrews"
     ),
